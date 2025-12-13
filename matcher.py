@@ -4,7 +4,8 @@ from sentence_transformers import SentenceTransformer
 from tqdm import tqdm
 
 # --- CONFIGURATION ---
-MILVUS_URI = "http://192.168.0.175:19530"
+# MILVUS_URI = "http://192.168.0.175:19530"
+MILVUS_URI = "http://172.20.10.3:19530"  # phone
 COLLECTION_NAME = "glass_catalog"
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
 

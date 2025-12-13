@@ -1,0 +1,8 @@
+pandas
+openpyxl
+google-generativeai
+pymilvus
+sentence-transformers
+tqdm
+streamlit
+python-dotenv
